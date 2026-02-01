@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basic Operator Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <h1>Usman Public School</h1>
+    <p>Campus 35 | Basic Calculator</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Calculator Section -->
+    <section class="calculator-section">
+      <h2>Basic Calculator</h2>
+
+      <input type="number" id="num1" placeholder="Enter first number">
+      <input type="number" id="num2" placeholder="Enter second number">
+
+      <div class="buttons-grid">
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Subtract</button>
+        <button onclick="multiply()">Multiply</button>
+        <button onclick="divide()">Divide</button>
+        <button onclick="checkEvenOdd()">Even / Odd</button>
+        <button class="reset-btn" onclick="resetCalculator()">Reset</button>
+      </div>
+
+      <div class="output-box" id="output">Result will appear here</div>
+    </section>
+
+    <!-- Students Section -->
+    <section class="group-section">
+      <h2>Group Work Students</h2>
+
+      <div class="group-grid">
+        <div class="student-card">Ali</div>
+        <div class="student-card">Ahmed</div>
+        <div class="student-card">Fatima</div>
+        <div class="student-card">Ayesha</div>
+        <div class="student-card">Usman</div>
+        <div class="student-card">Hassan</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
