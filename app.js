@@ -1,63 +1,86 @@
 
+
 function add() {
     let x = document.getElementById("num1").value;
     let y = document.getElementById("num2").value;
     let output = document.getElementById("output");
     output.innerHTML = "";
-    output.innerHTML = Number(x) + Number(y);
+    if (x === "" || y === "") {
+        output.innerHTML = "Please enter both numbers"
+    }
+    else {
+        output.innerHTML = Number(x) + Number(y);
+    }
 }
-
 function sub() {
-    let x = document.getElementById("num1").value;
+     let x = document.getElementById("num1").value;
     let y = document.getElementById("num2").value;
     let output = document.getElementById("output");
     output.innerHTML = "";
-    output.innerHTML = Number(x) - Number(y);
+    if (x === "" || y === "") {
+        output.innerHTML = "Please enter both numbers"
+    }
+    else {
+        output.innerHTML = Number(x) - Number(y);
+    }
 }
 function multiply() {
-    let x = document.getElementById("num1").value;
+   let x = document.getElementById("num1").value;
     let y = document.getElementById("num2").value;
     let output = document.getElementById("output");
     output.innerHTML = "";
-    output.innerHTML = Number(x) * Number(y);
+    if (x === "" || y === "") {
+        output.innerHTML = "Please enter both numbers"
+    }
+    else {
+        output.innerHTML = Number(x) * Number(y);
+    }
 }
 function divide() {
     let x = document.getElementById("num1").value;
     let y = document.getElementById("num2").value;
     let output = document.getElementById("output");
     output.innerHTML = "";
-    output.innerHTML = Number(x) / Number(y);
+    if (x === "" || y === "") {
+        output.innerHTML = "Please enter both numbers"
+    }
+    else {
+        output.innerHTML = Number(x) / Number(y);
+    }
 }
 function checkEvenOdd() {
-    let x = Number(document.getElementById("num1").value);
-    let y = Number(document.getElementById("num2").value);
+   let x = document.getElementById("num1").value;
+    let y = document.getElementById("num2").value;
     let output = document.getElementById("output");
-    let result = "";
-
-    // Check x
-    if (!Number.isInteger(x)) {
-        result += x + " is neither even nor odd.<br>";
-    } else if (x % 2 === 0) {
-        result += x + " is even.<br>";
-    } else {
-        result += x + " is odd.<br>";
+    output.innerHTML = "";
+    if (x === "") {
+        output.innerHTML = "Please enter both numbers"
     }
-
-    // Check y
-    if (!Number.isInteger(y)) {
-        result += y + " is neither even nor odd.";
-    } else if (y % 2 === 0) {
-        result += y + " is even.";
-    } else {
-        result += y + " is odd.";
+    else if (!Number.isInteger(Number(x))) {
+        output.innerHTML = x + " is neither even nor odd number";
     }
-
-    output.innerHTML = result;
+    else if (Number(x) % 2 === 0) {
+        output.innerHTML = x + " is even number number";
+    }
+    else {
+        output.innerHTML = x + " is odd number number";
+    }
+    if (y === "") {
+        output.innerHTML = "Please enter both numbers"
+    }
+    else if (!Number.isInteger(Number(y))) {
+        output.innerHTML += "<br>" + y + " is neither even nor odd number";
+    }
+    else if (Number(y) % 2 === 0) {
+        output.innerHTML += "<br>" + y + " is even number";
+    }
+    else {
+        output.innerHTML += "<br>" + y + " is odd number";
+    }
 }
 
-// 🔹 Reset function
 function resetCalculator() {
     document.getElementById("num1").value = "";
     document.getElementById("num2").value = "";
-    document.getElementById("output").innerText = "Result will appear here";
+    document.getElementById("output").innerHTML = "Result will appear here";
 }
